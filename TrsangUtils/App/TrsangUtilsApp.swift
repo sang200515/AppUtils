@@ -13,6 +13,5 @@ struct TrsangUtilsApp: App {
         WindowGroup {
             ContentView()
         }
-        .defaultSize(width: 1280, height: 800)
     }
 }

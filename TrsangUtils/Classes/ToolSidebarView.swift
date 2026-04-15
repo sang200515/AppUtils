@@ -6,16 +6,10 @@ struct ToolSidebarView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            VStack(alignment: .leading, spacing: 4) {
-                Text("Chức năng")
-                    .font(.title3.weight(.bold))
-                    .foregroundStyle(.white)
-
-                Text("Chỉ còn một feature đã hoàn thiện để dùng thật.")
-                    .font(.subheadline)
-                    .foregroundStyle(.white.opacity(0.6))
-            }
-
+            Text("Chức năng")
+                .font(.title3.weight(.bold))
+                .foregroundStyle(.white)
+            
             VStack(spacing: 10) {
                 ForEach(tools) { tool in
                     ToolRowButton(
@@ -32,7 +26,7 @@ struct ToolSidebarView: View {
             Spacer()
         }
         .padding(16)
-        .frame(width: 404)
+        .frame(width: 304)
         .background {
             RoundedRectangle(cornerRadius: 28, style: .continuous)
                 .fill(.white.opacity(0.03))
