@@ -1,0 +1,32 @@
+{
+  "source": "/Users/sangtruong/Desktop/TrsangUtils/TrsangUtils/Features/ToolWorkbench/Views/ToolWorkbenchView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Dán JSON vào đây để chuyển sang YAML.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 210
+        }
+      },
+      {
+        "comment": "",
+        "key": "Output:",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 232
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copy",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 239
+        }
+      }
+    ]
+  },
+  "version": 1
+}

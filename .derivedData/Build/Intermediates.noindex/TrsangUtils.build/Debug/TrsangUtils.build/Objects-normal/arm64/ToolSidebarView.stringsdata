@@ -1,0 +1,24 @@
+{
+  "source": "/Users/sangtruong/Desktop/TrsangUtils/TrsangUtils/Features/ToolWorkbench/Views/ToolSidebarView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Chức năng",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 10
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chỉ còn một feature đã hoàn thiện để dùng thật.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 14
+        }
+      }
+    ]
+  },
+  "version": 1
+}
